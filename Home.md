@@ -8,6 +8,7 @@
 - HTML Advanced / HTML2: Tables and Forms
 - Advanced CSS: Layouts
 - CSS Präprozessoren & Methodologien
+- Javascript
 - API-JSON-XML
 - Debugging
 - Responsive Design
