@@ -47,3 +47,6 @@ Nach dem Workshop wissen die Teilnehmer, was CSS ist, wie es funktioniert und k√
 - API-JSON-XML
 - Debugging
 - Responsive Design
+- Reverse Engineering/ Disassemble
+- Super Power Programming
+- Group Programming
