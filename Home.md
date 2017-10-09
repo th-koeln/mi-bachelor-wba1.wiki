@@ -20,7 +20,9 @@ Definitionen und Funktionen, Konzepte, wesentliche Commands: init, commit, merge
 > Workshop, ca. 240 Min, für Rookies
 
 HTML Defined and its History, HTML Syntax, Semantic Markup, Structure of HTML, Quick Tour of HTML, HTML
-Semantic Elements, Validation. Am Ende des Workshop sollten die Teilnehmer eine einfache HTML erstellen können.
+Semantic Elements, Validation. 
+
+Am Ende des Workshop sollten die Teilnehmer eine einfache HTML erstellen können.
 
 - CSS Basics / CSS1: Introduction
 - HTML Advanced / HTML2: Tables and Forms
