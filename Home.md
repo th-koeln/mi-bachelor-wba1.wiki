@@ -42,14 +42,17 @@ Nach dem Workshop wissen die Teilnehmer, was CSS ist, wie es funktioniert und k�
 ### HTML Advanced / HTML2: Tables and Forms
 > Workshop, ca. 240 Min, f체r Rookies
 
-Introducing Tables, Styling Tables, Introducing Forms, Form Control
-Elements, Table and Form Accessibility, Microformats
+Introducing Tables; Styling Tables; Introducing Forms; Form Control Elements; Table and Form Accessibility; Microformats
 
 ### Advanced CSS: Layouts
 > Workshop, ca. 240 Min (oder l채nger), f체r Rookies & Intermediates
 
-Normal Flow, Positioning Elements, Floating Elements, Multicolumn Layouts, Flexbox, Approaches to CSS Layout, Responsive Design, CSS Frameworks
+Normal Flow; Positioning Elements; Floating Elements; Multicolumn Layouts; Flexbox; Approaches to CSS Layout; Responsive Design; CSS Frameworks
 
+### JavaScript: Client-Side Scripting
+> Workshop, ca. 240 Min, f체r Rookies
+
+What is JavaScript; JavaScript Design; Using JavaScript; Syntax; Objects; DOM; Events
 
 - CSS Pr채prozessoren & Methodologien
 - Javascript
