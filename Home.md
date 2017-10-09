@@ -39,8 +39,13 @@ What is CSS?; CSS Syntax; Location of Styles; Selectors; The Cascade: How Styles
 Nach dem Workshop wissen die Teilnehmer, was CSS ist, wie es funktioniert und können einfache CSS Befehle auf ihr HTML Markup anwenden.
 
 
+### HTML Advanced / HTML2: Tables and Forms
+> Workshop, ca. 240 Min, für Rookies
 
-- HTML Advanced / HTML2: Tables and Forms
+Introducing Tables, Styling Tables, Introducing Forms, Form Control
+Elements, Table and Form Accessibility, Microformats
+
+
 - Advanced CSS: Layouts
 - CSS Präprozessoren & Methodologien
 - Javascript
