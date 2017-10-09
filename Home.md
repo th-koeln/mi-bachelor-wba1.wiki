@@ -31,7 +31,15 @@ Semantic Elements; Validation.
 
 Am Ende des Workshops haben die Teilnehmer eine einfache HTML erstellt.
 
-- CSS Basics / CSS1: Introduction
+### CSS Basics / CSS1: Introduction
+> Workshop, ca. 240 Min, für Rookies
+
+What is CSS?; CSS Syntax; Location of Styles; Selectors; The Cascade: How Styles Interact; The Box Model; CSS Text Styling
+
+Nach dem Workshop wissen die Teilnehmer, was CSS ist, wie es funktioniert und können einfache CSS Befehle auf ihr HTML Markup anwenden.
+
+
+
 - HTML Advanced / HTML2: Tables and Forms
 - Advanced CSS: Layouts
 - CSS Präprozessoren & Methodologien
