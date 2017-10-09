@@ -2,13 +2,8 @@
 > in Arbeit
 
 ### Web-basics / How the Web Works
-> Vortrag 
-- Definitions and History
-- Client-Server Model
-- Domain Name System
-- Hypertext Transfer Protocol (HTTP)
-- Uniform Resource
-- Locators (URL) 8 Web Servers
+- Vortrag 
+- Inhalt: Definitions and History, Client-Server Model, Domain Name System, Hypertext Transfer Protocol (HTTP), Uniform Resource, Locators (URL) 8 Web Servers
 
 - Git und GitHub
 - HTML Basics / HTML1: Overview
