@@ -49,15 +49,23 @@ Introducing Tables; Styling Tables; Introducing Forms; Form Control Elements; Ta
 
 Normal Flow; Positioning Elements; Floating Elements; Multicolumn Layouts; Flexbox; Approaches to CSS Layout; Responsive Design; CSS Frameworks
 
-### JavaScript: Client-Side Scripting
+### JavaScript Basics: Client-Side Scripting
 > Workshop, ca. 240 Min, für Rookies
 
 What is JavaScript; JavaScript Design; Using JavaScript; Syntax; Objects; DOM; Events
 
+### Web Media
+> Workshop, ca. 240 Min (oder länger), für Rookies & Intermediates
+
+Digital Representation; Color Models; Image Concepts; File Formats; Audio and Video; HTML5 Canvas;
+
+
+### Advanced JavaScript
+> Workshop, ca. 240 Min (oder länger), für Rookies & Intermediates
+
+JavaScript Pseudo-Classes; AJAX; Canvas; Closures; Asynchronous File Transmission; jquery?; Debugging; JSON
+
 - CSS Präprozessoren & Methodologien
-- Javascript
-- API-JSON-XML
-- Debugging
 - Responsive Design
 - Reverse Engineering/ Disassemble
 - Super Power Programming
