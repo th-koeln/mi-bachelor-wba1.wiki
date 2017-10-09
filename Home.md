@@ -55,7 +55,7 @@ Normal Flow; Positioning Elements; Floating Elements; Multicolumn Layouts; Flexb
 What is JavaScript; JavaScript Design; Using JavaScript; Syntax; Objects; DOM; Events
 
 ### Web Media
-> Workshop, ca. 240 Min (oder länger), für Rookies & Intermediates
+> Workshop, ca. 240 Min, für Rookies & Intermediates
 
 Digital Representation; Color Models; Image Concepts; File Formats; Audio and Video; HTML5 Canvas;
 
@@ -70,3 +70,9 @@ JavaScript Pseudo-Classes; AJAX; Canvas; Closures; Asynchronous File Transmissio
 - Reverse Engineering/ Disassemble
 - Super Power Programming
 - Group Programming
+- SEO?
+- Security?
+- Performance?
+- Web Application Design? (Real World Web Software Design, Principle of Layering, Design Patterns in Web Context. Presentation Patterns, Data and Domain Patterns)
+ 
+
