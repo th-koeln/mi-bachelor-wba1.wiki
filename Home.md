@@ -45,8 +45,12 @@ Nach dem Workshop wissen die Teilnehmer, was CSS ist, wie es funktioniert und k�
 Introducing Tables, Styling Tables, Introducing Forms, Form Control
 Elements, Table and Form Accessibility, Microformats
 
+### Advanced CSS: Layouts
+> Workshop, ca. 240 Min (oder länger), für Rookies & Intermediates
 
-- Advanced CSS: Layouts
+Normal Flow, Positioning Elements, Floating Elements, Multicolumn Layouts, Flexbox, Approaches to CSS Layout, Responsive Design, CSS Frameworks
+
+
 - CSS Präprozessoren & Methodologien
 - Javascript
 - API-JSON-XML
