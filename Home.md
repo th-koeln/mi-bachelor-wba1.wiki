@@ -4,12 +4,17 @@
 ### Web-basics / How the Web Works
 > Vortrag, ca. 60 Min, für alle
 
-Definitions and History, Client-Server Model, Domain Name System, Hypertext Transfer Protocol (HTTP), Uniform Resource, Locators(URL), Web Servers
+Definitions and History, Client-Server Model, Domain Name System, Hypertext Transfer Protocol (HTTP), Uniform Resource, Locators(URL), Web Servers, The Web Standards Project
+
+Am Ende des Vortrages kennen die Teilnehmer wesentliche Definitionen, Technologien und Konzepte des Web.
+
 
 ### Tooling & Dev Basics
 > Training, ca. 120 Min, für Rookies
 
-WBA relevante Konsolenbefehle, SSH, FTP, Editor, BrowserDev Tools, (ADV) Webserver
+WBA relevante Konsolenbefehle, SSH, FTP, Editor, BrowserDev Tools, (ADV)-Webserver
+
+
 
 ### GIT und GitHub Basics
 > Training, ca. 120 Min, für Rookies
