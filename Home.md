@@ -2,7 +2,7 @@
 > in Arbeit
 
 ### Web-basics / How the Web Works
-### Vortrag, ca. 60 Min
+#### Vortrag, ca. 60 Min
 Definitions and History, Client-Server Model, Domain Name System, Hypertext Transfer Protocol (HTTP), Uniform Resource, Locators(URL), Web Servers
 
 - Git und GitHub
