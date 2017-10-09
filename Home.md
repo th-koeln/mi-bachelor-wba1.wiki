@@ -65,7 +65,9 @@ Digital Representation; Color Models; Image Concepts; File Formats; Audio and Vi
 
 JavaScript Pseudo-Classes; AJAX; Canvas; Closures; Asynchronous File Transmission; jquery?; Debugging; JSON
 
-- CSS Präprozessoren & Methodologien
+### Weitere Vorschläge
+
+- CSS Methodologien?
 - Responsive Design
 - Reverse Engineering/ Disassemble
 - Super Power Programming
@@ -75,4 +77,8 @@ JavaScript Pseudo-Classes; AJAX; Canvas; Closures; Asynchronous File Transmissio
 - Performance?
 - Web Application Design? (Real World Web Software Design, Principle of Layering, Design Patterns in Web Context. Presentation Patterns, Data and Domain Patterns)
 - Managing State? (The Problem of State; Passing Information via Query Strings; Passing Information via the URL Path; Serialization; HTML5 Web Storage; Cookies; Caching; Session State)
-
+- SPA Development?
+- Testing?
+- Build Tools?
+- CSS Tools?
+- State of the art Stack
