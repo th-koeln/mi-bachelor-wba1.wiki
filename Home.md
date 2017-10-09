@@ -1,7 +1,8 @@
 ## Workshops, Trainings und Co. - Sammlung
 > in Arbeit
 
-- Web-basics / How the Web Works
+### Web-basics / How the Web Works
+> Vortrag 
 - Git und GitHub
 - HTML Basics / HTML1: Overview
 - CSS Basics / CSS1: Introduction
