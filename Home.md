@@ -74,5 +74,5 @@ JavaScript Pseudo-Classes; AJAX; Canvas; Closures; Asynchronous File Transmissio
 - Security?
 - Performance?
 - Web Application Design? (Real World Web Software Design, Principle of Layering, Design Patterns in Web Context. Presentation Patterns, Data and Domain Patterns)
- 
+- Managing State? (The Problem of State; Passing Information via Query Strings; Passing Information via the URL Path; Serialization; HTML5 Web Storage; Cookies; Caching; Session State)
 
