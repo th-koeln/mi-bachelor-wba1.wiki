@@ -11,6 +11,13 @@ Definitions and History, Client-Server Model, Domain Name System, Hypertext Tran
 
 WBA relevante Konsolenbefehle, SSH, FTP, Editor, BrowserDev Tools, (ADV) Webserver
 
+### GIT und GitHub Basics
+> Training, ca. 120 Min
+
+Definitionen und Funktionen, Konzepte, wesentliche Commands: init, commit, merge, pull, push, branch, checkout, ???
+
+
+
 - Git und GitHub
 - HTML Basics / HTML1: Overview
 - CSS Basics / CSS1: Introduction
