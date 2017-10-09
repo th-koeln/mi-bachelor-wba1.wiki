@@ -12,14 +12,16 @@ Am Ende des Vortrages kennen die Teilnehmer wesentliche Definitionen, Technologi
 ### Tooling & Dev Basics
 > Training, ca. 120 Min, für Rookies
 
-WBA relevante Konsolenbefehle, SSH, FTP, Editor, BrowserDev Tools, (ADV)-Webserver
+WBA relevante Konsolenbefehle; SSH; FTP; Editor; BrowserDev Tools; (ADV)-Webserver
 
+Nach dem Training haben die Teilnehmer ihre WebDev Umgebung aufgebaut und sind arbeitsfähig. Sie haben eine erste Website auf dem ADV Server deployed.
 
-
-### GIT und GitHub Basics
+### GIT, GitHub Basics & GitHub Pages
 > Training, ca. 120 Min, für Rookies
 
-Definitionen und Funktionen, Konzepte, wesentliche Commands: init, commit, merge, pull, push, branch, checkout, ???
+Definitionen und Funktionen; Konzepte; wesentliche Commands: init, commit, merge, pull, push, branch, checkout, ???; GitHub Pages
+
+Am Ende des Trainings kennen die Teilnehmer die Funktionsweise von GIT, sind arbeitsfähig und haben eine kleine Website als GitHub Page veröffentlicht.
 
 ### HTML Basics / HTML1: Overview
 > Workshop, ca. 240 Min, für Rookies
