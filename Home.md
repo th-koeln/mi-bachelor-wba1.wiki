@@ -26,10 +26,10 @@ Am Ende des Trainings kennen die Teilnehmer die Funktionsweise von GIT, sind arb
 ### HTML Basics / HTML1: Overview
 > Workshop, ca. 240 Min, für Rookies
 
-HTML Defined and its History, HTML Syntax, Semantic Markup, Structure of HTML, Quick Tour of HTML, HTML
-Semantic Elements, Validation. 
+HTML Defined and its History; HTML Syntax; Semantic Markup; Structure of HTML; Quick Tour of HTML; HTML
+Semantic Elements; Validation. 
 
-Am Ende des Workshop sollten die Teilnehmer eine einfache HTML erstellen können.
+Am Ende des Workshops haben die Teilnehmer eine einfache HTML erstellt.
 
 - CSS Basics / CSS1: Introduction
 - HTML Advanced / HTML2: Tables and Forms
