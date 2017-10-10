@@ -70,7 +70,6 @@ JavaScript Pseudo-Classes; AJAX; Canvas; Closures; Asynchronous File Transmissio
 - CSS Methodologien?
 - Responsive Design
 - Reverse Engineering/ Disassemble
-- Super Power Programming
 - Group Programming
 - SEO?
 - Security?
