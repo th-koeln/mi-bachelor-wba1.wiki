@@ -82,4 +82,4 @@ JavaScript Pseudo-Classes; AJAX; Canvas; Closures; Asynchronous File Transmissio
 - Build Tools?
 - CSS Tools?
 - State of the art Stack
-- Fun Canvas & CSS (colored mosaic) 
+- Fun with Canvas & CSS (colored mosaic) 
