@@ -63,7 +63,7 @@ Digital Representation; Color Models; Image Concepts; File Formats; Audio and Vi
 ### Advanced JavaScript
 > Workshop, ca. 240 Min (oder länger), für Rookies & Intermediates
 
-JavaScript Pseudo-Classes; AJAX; Canvas; Closures; Asynchronous File Transmission; jquery?; Debugging; JSON
+JavaScript Pseudo-Classes; AJAX; Canvas; Closures; Asynchronous File Transmission; jquery?; Debugging; JSON; JS Frameworks?
 
 ### Weitere Vorschläge
 
@@ -76,7 +76,7 @@ JavaScript Pseudo-Classes; AJAX; Canvas; Closures; Asynchronous File Transmissio
 - Performance?
 - Web Application Design? (Real World Web Software Design, Principle of Layering, Design Patterns in Web Context. Presentation Patterns, Data and Domain Patterns)
 - Managing State? (The Problem of State; Passing Information via Query Strings; Passing Information via the URL Path; Serialization; HTML5 Web Storage; Cookies; Caching; Session State)
-- SPA Development?
+- JS Frameworks/ SPA Development?
 - Testing?
 - Build Tools?
 - CSS Tools?
