@@ -17,6 +17,7 @@ WBA relevante Konsolenbefehle; SSH; FTP; Editor; BrowserDev Tools; (ADV)-Webserv
 Nach dem Training haben die Teilnehmer ihre WebDev Umgebung aufgebaut und sind arbeitsfähig. Sie haben eine erste Website auf dem ADV Server deployed.
 
 _Anmerkung Sascha:_ Eventuell wäre es hilfreich einen Editor vorzugeben, da die Betreuung mit unterschiedlichen Editoren oft schwierig ist. Allein in AP war es schon schwierig und da gibt es effektiv nur 3-4 Optionen. Im Bereich WebDev gibt es ja unzählige Möglichkeiten.
+
 _c:_ AUs meiner Sicht können die nutzen, was sie wollen, aber wir sollten klar machen, was wir supporten, ok?
 
 Liste Konsolenbefehle: 
@@ -65,6 +66,7 @@ Nach dem Workshop wissen die Teilnehmer, was CSS ist, wie es funktioniert und k�
 Introducing Tables; Styling Tables; Introducing Forms; Form Control Elements; Table and Form Accessibility; Microformats
 
 _Anmerkung Sascha:_ (Video Element (Brücke AVM / Youtube))?
+
 _c:_ Gute Idee, vielleicht aber besser bei Web-Media
 
 ### Advanced CSS: Layouts
