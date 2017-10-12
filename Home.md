@@ -44,6 +44,11 @@ _c:_ Ich fürchte da müssen wir zwei Workshops draus machen
 
 Am Ende des Trainings kennen die Teilnehmer die Funktionsweise von GIT, sind arbeitsfähig und haben eine kleine Website als GitHub Page veröffentlicht.
 
+[Git Basics 2015](http://th-koeln.github.io/wba1-2015/git-basics/#/)
+[Git Basics Hands-on 2015](http://th-koeln.github.io/wba1-2015/git-basics-hands-on/#/)
+[Git Advanced 2015](http://th-koeln.github.io/wba1-2015/git-advanced/)
+
+
 ### HTML Basics / HTML1: Overview
 > Workshop, ca. 240 Min, für Rookies
 
