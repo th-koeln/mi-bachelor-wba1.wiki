@@ -1,17 +1,15 @@
 # Beste Bewerbung
 
-** Bewerber hat in der Vergangenheit eine lauffähige und vorzeigbare Kunden-Webseite erstellt (oder ein anderes Projekt vorzeigen an dem er gearbeitet hat inkl. Code-Nachweis) oder hat aktiv an mindestens einem Open Source Projekt mitgewirkt
-
-** Bewerber ist Aktiver Stack-Overflow Nutzer oder ist/war Tutor an einer Hochschule
-
-** Bewerber besitzt sehr gute HTML/CSS/Javascript Kenntnisse
-** Bewerber kennt sich mit diversen HTML/CSS/Javascript-Frameworks aus
-** Bewerber hat im Team schon gearbeitet / ggf. schon Teams geleitet oder gelehrt
-** Bewerber besitzt gutes Git-Wissen
-** Bewerber ist "länger" aktiver Web-Nutzer und hat sehr gute Kenntnisse im WWW (z.b.: SEO Optimierung, Analytics, Conversion Tracking, etc.)
-** Bewerber hat ggf. schon ein Startup Gegründet oder am Laufen (oder ist gescheitert)
-** Bewerber zeigt sonstiges sehr gutes Fachwissen (Frontend oder Backend) im Web
-** Bewerber hat Bock ;-)
+* Bewerber hat in der Vergangenheit eine lauffähige und vorzeigbare Kunden-Webseite erstellt (oder ein anderes Projekt vorzeigen an dem er gearbeitet hat inkl. Code-Nachweis) oder hat aktiv an mindestens einem Open Source Projekt mitgewirkt
+* Bewerber ist Aktiver Stack-Overflow Nutzer oder ist/war Tutor an einer Hochschule
+* Bewerber besitzt sehr gute HTML/CSS/Javascript Kenntnisse
+* Bewerber kennt sich mit diversen HTML/CSS/Javascript-Frameworks aus
+* Bewerber hat im Team schon gearbeitet / ggf. schon Teams geleitet oder gelehrt
+* Bewerber besitzt gutes Git-Wissen
+* Bewerber ist "länger" aktiver Web-Nutzer und hat sehr gute Kenntnisse im WWW (z.b.: SEO Optimierung, Analytics, Conversion Tracking, etc.)
+* Bewerber hat ggf. schon ein Startup Gegründet oder am Laufen (oder ist gescheitert)
+* Bewerber zeigt sonstiges sehr gutes Fachwissen (Frontend oder Backend) im Web
+* Bewerber hat Bock ;-)
 
 # Gute Bewerbung
 
