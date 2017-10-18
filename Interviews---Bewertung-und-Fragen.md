@@ -1,7 +1,9 @@
 # Beste Bewerbung
 
 ** Bewerber hat in der Vergangenheit eine lauffähige und vorzeigbare Kunden-Webseite erstellt (oder ein anderes Projekt vorzeigen an dem er gearbeitet hat inkl. Code-Nachweis) oder hat aktiv an mindestens einem Open Source Projekt mitgewirkt
+
 ** Bewerber ist Aktiver Stack-Overflow Nutzer oder ist/war Tutor an einer Hochschule
+
 ** Bewerber besitzt sehr gute HTML/CSS/Javascript Kenntnisse
 ** Bewerber kennt sich mit diversen HTML/CSS/Javascript-Frameworks aus
 ** Bewerber hat im Team schon gearbeitet / ggf. schon Teams geleitet oder gelehrt
