@@ -6,7 +6,7 @@
 * Bewerber kennt sich mit diversen HTML/CSS/Javascript-Frameworks aus
 * Bewerber hat im Team schon gearbeitet / ggf. schon Teams geleitet oder gelehrt
 * Bewerber besitzt gutes Git-Wissen
-* Bewerber ist "länger" aktiver Web-Nutzer und hat sehr gute Kenntnisse im WWW (z.b.: SEO Optimierung, Analytics, Conversion Tracking, etc.)
+* Bewerber ist "langer" aktiver Web-Nutzer und hat sehr gute Kenntnisse im WWW (z.b.: SEO Optimierung, Analytics, Conversion Tracking, etc.)
 * Bewerber hat ggf. schon ein Startup Gegründet oder am Laufen (oder ist gescheitert)
 * Bewerber zeigt sonstiges sehr gutes Fachwissen (Frontend oder Backend) im Web
 * Bewerber hat Bock ;-)
