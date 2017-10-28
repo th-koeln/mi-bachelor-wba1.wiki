@@ -5,4 +5,20 @@ Wir werden Ihnen eine Woche vor der finalen Challenge das Thema vorstellen. Dies
 ## Problemverständnis & Anaylse
 - Sie sind in der Lage den Kern des Problems zu verstehen 
 - zum besseren Problemverständnis nutzen sie geeignete Recherchemaßnahmen 
-- Sie dokumentieren ihr
+- Sie gehen systematisch vor
+- Sie dokumentieren Ihr Vorgehen
+
+## Idee & Konzept
+- Sie sind in der Lage verschiedene Ansätze zur Problemlösung zu entwickeln
+- Sie können den aussichtsreichsten Ansatz ermitteln und argumentieren 
+- Sie sind in der Lage Ihre Idee und Ihr Konzept kurz und prägnant zu beschreiben und darzustellen
+
+## Realisierung 
+- Sie können ihr Konzept in einen erfahrbaren Prototypen umsetzen
+- Sie erkennen die Kernfunktionen und sind in der Lage diese zu realisieren
+- Sie erkennen die Sekundärfunktionen und sind in der Lage diese verständlich darzustellen (Fake it until you make it)
+- (weitere technische und organisatorische finden Sie weiter unten)
+
+## Präsentation & Dokumentation
+
+# Organisation & Relexion
