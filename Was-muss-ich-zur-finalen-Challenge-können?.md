@@ -34,6 +34,6 @@ Wir werden Ihnen eine Woche vor der finalen Challenge das Thema vorstellen. Dies
 
 ## Folgende Skills werden von unserer Seite erwartet
 
-** GIT **
+** GIT **  
 Sie müssen Ihr komplettes Projekt über ein Git Repo abbilden. Wir prüfen Ihre Beiträge via [Github Insights](http://bit.ly/2gRcUmA). Um via GitHub arbeiten zu können, brauchen Sie einen Github Account und sollten mit den folgenden Begriffen und Konzepten vertraut sein und sollten diese auch anwenden können: git add, git commit, git merge, git branch, git pull, git push, git status, git diff, git checkout. Darüber hinaus sollten Sie in der Lage sein eine GitHub.io Seite für Ihre Dokumentation anlegen zu können.
  
