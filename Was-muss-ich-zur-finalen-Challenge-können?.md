@@ -20,5 +20,14 @@ Wir werden Ihnen eine Woche vor der finalen Challenge das Thema vorstellen. Dies
 - (weitere technische und organisatorische finden Sie weiter unten)
 
 ## Präsentation & Dokumentation
+- Sie sind in der Lage Ihr Konzept in 90 Sekunden vorzustellen.
+- Sie sind in der Lage Ihr Ergebnis in 90 Sekunden vorzustellen.
+- Sie können Ihr Projekt in ansprechender und professioneller Form via github.io dokumentieren.  
 
-# Organisation & Relexion
+## Organisation & Reflexion
+- Sie sind in der Lage sich im Team zu organisieren
+- der Workload ist im Team etwa gleich verteilt
+- Sie sorgen für eine gleichwertige Sichtbarkeit aller Teammitglieder
+- Sie gehen offensiv mit Defiziten im Vorgehen, der Idee oder des Ergebnisses um
+
+ 
