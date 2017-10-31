@@ -41,7 +41,7 @@ Der Workshop wird auf Basis von Niveaustufen bewertet. Der Bewertung liegen folg
 
 **schlechter Workshop**
 * der Studierende ist unsicher in seinem Themengebiet
-* der Workshop schlecht oder gar nicht strukturiert
+* der Workshop ist schlecht oder gar nicht strukturiert
 * der Workshop ist unzureichend vorbereitet
 * die Inhalte werden unverständlich vorgetragen
 * die Teilnehmer werden während der Bearbeitung von Aufgaben nicht oder unzureichend durch den Studierenden unterstützt
