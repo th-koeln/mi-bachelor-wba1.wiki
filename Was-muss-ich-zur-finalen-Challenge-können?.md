@@ -37,13 +37,13 @@ Wir werden Ihnen eine Woche vor der finalen Challenge das Thema vorstellen. Dies
 **GIT**  
 Sie müssen Ihr komplettes Projekt über ein Git Repo abbilden. Wir prüfen Ihre Beiträge via [Github Insights](http://bit.ly/2gRcUmA). Um via GitHub arbeiten zu können, brauchen Sie einen Github Account und sollten mit den folgenden Begriffen und Konzepten vertraut sein und sollten diese auch anwenden können: `git add`, `git commit`, `git merge`, `git branch`, `git pull`, `git push`, `git status`, `git diff`, `git checkout`. Darüber hinaus sollten Sie in der Lage sein eine GitHub.io Seite für Ihre Dokumentation anlegen zu können.
 
-**HTML**
+**HTML**  
 Sie müssen in der Lage sein sauberes, gut strukturiertes semantisches Markup zu schreiben. Darüber hinaus sollten Sie in der Lage sein Ressourcen via Hyperlinks zu verknüpfen, bzw. diese einzubinden.
 
-**CSS**
+**CSS**  
 Sie sollten in der Lage sein sauberes, gut strukturiertes und möglichst robustes CSS zu schreiben. Sie dürfen ein CSS Framework verwenden. Der Einsatz von Pre- oder Postprozessoren ist erlaubt. Falls Sie eine CSS Methodologie wie BEM, SMACSS oder OOCSS wäre das sehr schön, aber erwartet wird es nicht.
 
-**Javascript**
+**Javascript**  
 Sie sollten in der Lage sein sauberes, gut strukturiertes und möglichst robustes Javascript zu schreiben. Sie dürfen ein Javascript Framework verwenden. Folgende Konzepte sollten Sie beherrschen: Variabeln, Schleifen, Funktionen, Bedingungen, Events, AJAX, JSON, Callbacks.
 
 **Weitere Themen/ Skills** 
