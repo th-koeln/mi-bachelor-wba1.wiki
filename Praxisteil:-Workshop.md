@@ -18,6 +18,7 @@ Der Workshop wird auf Basis von Niveaustufen bewertet. Der Bewertung liegen folg
 * die Zielerreichung des Workshops wird überprüft
 * die Übungen werden noch mal zusammengefasst und abmoderiert
 * der Workshop motiviert die Teilnehmer sich weiter mit dem Themengebiet auseinander zu setzen
+* die Mentoren/Experten und Unterstützer sind gebrieft worden und können entsprechend den Workshop ohne Einarbeitung unterstützen
 
 **Guter Workshop**
 * der Workshop verfolgt ein klares Ziel
@@ -26,6 +27,7 @@ Der Workshop wird auf Basis von Niveaustufen bewertet. Der Bewertung liegen folg
 * der Workshop ist gut vorbereitet, s.o.
 * die Inhalte werden verständlich, stilistisch und sprachlich gut erklärt 
 * die Teilnehmer werden während der Bearbeitung von Aufgaben durch den Studierenden unterstützt
+* die Mentoren/Experten und Unterstützer sind gebrieft worden und können entsprechend den Workshop unterstützen
 
 **Passabler Workshop**
 * der Studierende ist relativ sicher in seinem Themengebiet
