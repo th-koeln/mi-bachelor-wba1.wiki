@@ -1,0 +1,1 @@
+# Stuktur und Inhalte zum Workshop
