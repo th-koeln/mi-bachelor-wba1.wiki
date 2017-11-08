@@ -11,34 +11,34 @@ Der Funktionsumfang von Brackets kann, wie in vielen anderen Edtitoren auch, dur
 
 Folgende Plugins kann ich empfehlen:
 
-*Emmet*  
+**Emmet**  
 Wenn man dieses Tool beherrscht, kann man sehr schnell HTML-Code und CSS-Code erzeugen und bearbeiten.
 
-*Beautify*  
+**Beautify**  
 Mit diesem Plugin lässt sich über ein Shortcut HTML, CSS und JS automatisch formatieren.
 
-*Brackets Outline List*  
+**Brackets Outline List**  
 Eine Erweiterung, über welche man sich eine Outline, vom geöffneten Dokument, einblenden lassen kann.
 
-*Brackets Snippets*  
+**Brackets Snippets**  
 Zum Abspeichern und Aufrufen und Codeschnipseln
 
-*brackets-compare*
+**brackets-compare**
 Ein Diff-Tool, zum zeilenbasierten Vergleichen von zwei Dateien
 
-*Custom Work*
+**Custom Work**
 Erweitert Brackets um diverse Funktionen. Beispielsweise werden dadurch Icons vor jeder Datei und jedem Ordner im Dokumentenbaum angezeigt und eine Leiste am oberen Fenster, zur Verwaltung von Tabs.
 
-*EditorConfig*
+**EditorConfig**
 Zur Unterstützung von EditorConfig Files
 
-*Einzugslinien*
+**Einzugslinien**
 Zur Anzeige von Einzugslinien im Editor
 
-*Minimap*
+**Minimap**
 Zeigt eine kleine Map an, die eine Übersicht über den geöffneten Quellcode gibt.
 
-*Show Whitespace*
+**Show Whitespace**
 Visualisiert die Tabs und Spaces im Editor
 
 
