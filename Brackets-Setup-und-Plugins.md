@@ -23,22 +23,22 @@ Eine Erweiterung, über welche man sich eine Outline, vom geöffneten Dokument, 
 **Brackets Snippets**  
 Zum Abspeichern und Aufrufen und Codeschnipseln
 
-**brackets-compare**
+**brackets-compare**  
 Ein Diff-Tool, zum zeilenbasierten Vergleichen von zwei Dateien
 
-**Custom Work**
+**Custom Work**  
 Erweitert Brackets um diverse Funktionen. Beispielsweise werden dadurch Icons vor jeder Datei und jedem Ordner im Dokumentenbaum angezeigt und eine Leiste am oberen Fenster, zur Verwaltung von Tabs.
 
-**EditorConfig**
+**EditorConfig**  
 Zur Unterstützung von EditorConfig Files
 
-**Einzugslinien**
+**Einzugslinien**  
 Zur Anzeige von Einzugslinien im Editor
 
-**Minimap**
+**Minimap**  
 Zeigt eine kleine Map an, die eine Übersicht über den geöffneten Quellcode gibt.
 
-**Show Whitespace**
+**Show Whitespace**  
 Visualisiert die Tabs und Spaces im Editor
 
 
