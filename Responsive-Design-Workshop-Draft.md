@@ -1,13 +1,11 @@
 ## Struktur und Inhalte zum Workshop
 ## Einleitung
-Was ist Responsive Design ? Wie wird Responsive Design umgesetzt?
+Was ist Responsive Design? Wie wird Responsive Design umgesetzt?
 
 ## Ziel des Workshops
-Die Teilnehmer sollen durch einer aktiver Programmierung,unserer Hilfe und den Folien eigenständig eine statische Website in Responsive Design ändern. Auch ist eine Umsetzung in Mobiler Ansicht geplant. Dank einer Zusammenfassung am Ende sollten alle Teilnehmer mit einem großen Lernerfolg aus dem Workshop gehen.
+Die Teilnehmer sollen grundlegende Konzepte des Responsive Design kennen lernen und eigenständig ein statisches Design in ein reaktionsfähiges Design ändern. Auch ist die Realisierung einer in mobilen Ansicht geplant.
 
 ## Standard Auflösungen für die bekannten Endgeräte werden gezeigt
-
-
 
 ##  Wie teste ich ob eine Webseite "Responsive" ist?
 * Developer Tools
@@ -27,10 +25,10 @@ Die Teilnehmer sollen durch einer aktiver Programmierung,unserer Hilfe und den F
 ## Wie wichtig ist Resposive Design für das Marketing ? 
 (Für Onlineshop´s,Produkte die nur Online zu sehen sind,Werbung an sich)
 
-## Mobil First ?
-* Was ist das ?
+## Mobil First?
+* Was ist das?
 * Was bedeutet es?
-* Welchen Einfluss hat es auf den Suchalgorithmus von Google ?
+* Welchen Einfluss hat es auf den Suchalgorithmus von Google?
 
 ## Wie wird die Zukuft für Responsive Design aussehen?
 
