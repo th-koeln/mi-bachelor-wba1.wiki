@@ -7,6 +7,8 @@ Die Teilnehmer sollen durch einer aktiver Programmierung,unserer Hilfe und den F
 
 ## Standard Auflösungen für die bekannten Endgeräte werden gezeigt
 
+
+
 ##  Wie teste ich ob eine Webseite "Responsive" ist?
 * Developer Tools
 * Bildschirmgrößen testen
@@ -17,7 +19,7 @@ Die Teilnehmer sollen durch einer aktiver Programmierung,unserer Hilfe und den F
 * Allgemein Angepasst
 * Leute müssen keine Ahnung haben
 
-## Nachteile 
+## Nachteile wie:
 * Verbraucht gleiches Datenvolumen
 * Daher teurer für den Nutzer
 * Mobile Ansichten sind komprimierter
