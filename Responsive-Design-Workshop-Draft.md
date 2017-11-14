@@ -14,11 +14,11 @@ Die Teilnehmer sollen grundlegende Konzepte des Responsive Design kennen lernen 
  
 ## Vorteile wie:
 * Geräte-übergreifende Darstellung
-* Kostengünstiger (als was und warum?)
-* Allgemein Angepasst ( heißt was )
+
+
 
 ## Nachteile wie:
-* Verbraucht gleiches Datenvolumen/ Payload *als was und warum?*
+ 
 * Daher teurer für den Nutzer
 * Mobile Ansichten sind komprimierter
 * komplexer zu konzipieren und entwicklen
