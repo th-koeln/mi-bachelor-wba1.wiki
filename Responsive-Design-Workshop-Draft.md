@@ -12,15 +12,16 @@ Die Teilnehmer sollen grundlegende Konzepte des Responsive Design kennen lernen 
 * Bildschirmgrößen testen
  
 ## Vorteile wie:
-* Geräte übergreifende Flexibilität
-* Kostengünstiger
-* Allgemein Angepasst
-* Leute müssen keine Ahnung haben
+* Geräte-übergreifende Darstellung
+* Kostengünstiger (als was und warum?)
+* Allgemein Angepasst ( heißt was )
+* Leute müssen keine Ahnung haben ( wer und warum )
 
 ## Nachteile wie:
-* Verbraucht gleiches Datenvolumen
+* Verbraucht gleiches Datenvolumen/ Payload
 * Daher teurer für den Nutzer
 * Mobile Ansichten sind komprimierter
+* komplexer zu konzipieren und entwicklen
 
 ## Wie wichtig ist Resposive Design für das Marketing ? 
 (Für Onlineshop´s,Produkte die nur Online zu sehen sind,Werbung an sich)
