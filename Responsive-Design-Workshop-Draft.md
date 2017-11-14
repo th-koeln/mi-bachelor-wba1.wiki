@@ -1,4 +1,4 @@
-## Struktur und Inhalte zum Workshop
+## Struktur und Inhalte zum Workshop *Bitte besser strukturieren. Bisher sind alle Überschriften gleichgewichtig*
 ## Einleitung
 Was ist Responsive Design? Wie wird Responsive Design umgesetzt?
 
@@ -18,7 +18,7 @@ Die Teilnehmer sollen grundlegende Konzepte des Responsive Design kennen lernen 
 * Leute müssen keine Ahnung haben ( wer und warum )
 
 ## Nachteile wie:
-* Verbraucht gleiches Datenvolumen/ Payload
+* Verbraucht gleiches Datenvolumen/ Payload *als was und warum?*
 * Daher teurer für den Nutzer
 * Mobile Ansichten sind komprimierter
 * komplexer zu konzipieren und entwicklen
@@ -26,7 +26,7 @@ Die Teilnehmer sollen grundlegende Konzepte des Responsive Design kennen lernen 
 ## Wie wichtig ist Resposive Design für das Marketing ? 
 (Für Onlineshop´s,Produkte die nur Online zu sehen sind,Werbung an sich)
 
-## Mobil First?
+## Mobile First?
 * Was ist das?
 * Was bedeutet es?
 * Welchen Einfluss hat es auf den Suchalgorithmus von Google?
@@ -44,6 +44,9 @@ Die Teilnehmer sollen grundlegende Konzepte des Responsive Design kennen lernen 
 * Selten absolute Angaben
 * Media Queries
 
+
+*Aufgaben bitte explizit und präzise als Arbeitsanweisungen formulieren*  
+*Aufgaben bitte Korrekturlesen- oder lesen lassen.*
 ## Erste Aufgabe 
 
 Teilnehmer sehen sich die Statische Website an und sollten in Gruppen (2-4) Lösungsansätze finden bzw. erarbeiten 
@@ -61,7 +64,6 @@ Nach den aktiven Teil des Workshop´s wird nochmal alles Zusammengetragen und es
 [Verschiedene Responsive Designs auf einer Seite ](https://bradfrost.github.io/this-is-responsive/patterns.html)
 
 [Reponsive Design in einem Blick](https://www.responsive-webdesign.mobi/was-ist-responsive-webdesign/)
-
 
 
 
