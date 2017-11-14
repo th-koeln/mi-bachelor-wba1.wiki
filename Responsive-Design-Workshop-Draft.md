@@ -16,7 +16,6 @@ Die Teilnehmer sollen grundlegende Konzepte des Responsive Design kennen lernen 
 * Geräte-übergreifende Darstellung
 * Kostengünstiger (als was und warum?)
 * Allgemein Angepasst ( heißt was )
-* Leute müssen keine Ahnung haben ( wer und warum )
 
 ## Nachteile wie:
 * Verbraucht gleiches Datenvolumen/ Payload *als was und warum?*
@@ -35,7 +34,6 @@ Die Teilnehmer sollen grundlegende Konzepte des Responsive Design kennen lernen 
 ## Wie wird die Zukuft für Responsive Design aussehen?
 
 * Responsive Design wird sich durchsetzen
-* Einfach umsetzbar
 * Benutzerorientiert
 * Ansprechend
 
