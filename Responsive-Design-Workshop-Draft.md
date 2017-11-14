@@ -1,4 +1,5 @@
-## Struktur und Inhalte zum Workshop *Bitte besser strukturieren. Bisher sind alle Überschriften gleichgewichtig*
+## Struktur und Inhalte zum Workshop 
+*Bitte besser strukturieren. Bisher sind alle Überschriften gleichgewichtig*
 ## Einleitung
 Was ist Responsive Design? Wie wird Responsive Design umgesetzt?
 
