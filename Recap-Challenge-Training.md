@@ -1,7 +1,7 @@
 ## Rückschlüsse aus dem Challenge Training
 
 * Merge Konflikte müssen in jeder Datei direkt gelöst werden.  
-Schlecht ist:  
+* Schlecht ist:  
 
 ```css
 .title{
@@ -23,7 +23,7 @@ Schlecht ist:
 
 ```
 * HTML-Elemente müssen sinnvoll genutzt werden.  
-Schlecht ist:
+* Schlecht ist:
 ```html
   <div class="container">
 
@@ -75,7 +75,7 @@ Schlecht ist:
 
 ```
 * Commit Meldungen müssen aussagekräftig sein.  
-Schlechte Commit Meldungen sind:
+* Schlechte Commit Meldungen sind:
   * noch mehr Änderungen
   * kleine Änderungen
   * Footer
