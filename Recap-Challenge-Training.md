@@ -1,0 +1,1 @@
+## Rückschlüsse aus dem Challenge Training
