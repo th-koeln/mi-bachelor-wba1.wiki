@@ -80,3 +80,23 @@
   * kleine Änderungen
   * Footer
   * Header
+
+
+* CSS-Klassen am besten nur einmal beschreiben & erst recht nicht direkt hintereinander weg wie in diesem Beispiel:
+```
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+```
