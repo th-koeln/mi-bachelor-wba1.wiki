@@ -102,4 +102,5 @@ sup {
 ## Orga
 - bitte Teamnamen eintragen
 - bitte GitRepo eintragen
+- GitHub Klartextnamen angeben
 - [zum MI Wiki](https://www.medieninformatik.th-koeln.de/w/Web-basierte_Anwendungen_1:_WWW-Technologien:WS1718:Challange_Training_b_16_November_2017)
