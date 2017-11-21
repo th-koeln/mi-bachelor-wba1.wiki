@@ -99,3 +99,7 @@ sup {
   top: -0.5em;
 }
 ```
+## Orga
+- bitte Teamnamen eintragen
+- bitte GitRepo eintragen
+- [zum MI Wiki](https://www.medieninformatik.th-koeln.de/w/Web-basierte_Anwendungen_1:_WWW-Technologien:WS1718:Challange_Training_b_16_November_2017)
