@@ -51,7 +51,7 @@
 </div>
 ```
 
-```
+```html
 <header class="site-header">
     <nav class="site-header__navigation">
     </nav>
