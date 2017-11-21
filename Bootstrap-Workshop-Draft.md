@@ -1,28 +1,25 @@
 # Struktur und Inhalt des Bootstrap Workshops
 
 ## Einleitung
-Was ist Responsive Design?
-Was ist Bootstrap?
 Was ist ein Framework?
+Was ist Bootstrap?
+Was ist Responsive Design?
 
 ## Ziel des Workshops
-Anwendung vom Framework Bootstrap. Umgang mit einem Framework zur Erstellung eines Responsive Designs erlernen. Umsetzung verschiedener Komponenten zum einfachen Aufbauen einer Webseite.
+* Funktion von Frameworks verstehen
+* Anwendung von Bootstrap
+* Umgang mit Browser Developer Tools
+* Responsiven Webauftritt umsetzen
+* Vor- und Nachteile von Frameworks erkennen
 
-## Vorteile von Bootstrap
-* Komponenten
-* Grid
-* Navigation
-* Formulare
-* Tabellen
-* Jumbotron
-* Glyphicons
-## Nachteile 
-* Für kleine Projekte zu umfangreich
-* Performance
-* Schwer nachträglich in große Projekte zu implementieren
+## Vor- und Nachteile von Bootstrap (bzw. allgemein von Frameworks)
+
+## Bootstrap Komponenten
+
+[Bootstrap Doku](http://holdirbootstrap.de/)
 
 ## Statisch vs. responsive
-Wir zeigen eine nicht-responsive und eine responsive Seite (nicht unbedingt die gleiche Seite)
+Wir zeigen eine nicht-responsive und eine responsive Seite
 
 ## Aufgabe 1: HTML vorgeben und Klassen einsetzen
 Code auf Projektor, wir sagen Dinge die anzupassen sind, Studenten kommen nach vorne und ändern Code bzw. setzen Klassen ein. Z.B. Button von grün in blau ändern.
