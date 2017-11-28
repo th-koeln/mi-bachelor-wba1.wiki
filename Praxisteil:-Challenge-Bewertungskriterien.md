@@ -1,6 +1,6 @@
 # Beste Lösung
 - Das Team hat sich auf der Challenge Seite im MI-Wiki eingetragen, verfügt über ein GitHub Repo und hat dieses auf der Seite im Wiki verlinkt.
-- Das Team hat ein gutes, kreatives Konzept, bzw. einen guten und kreativen Lösungsansatz, der einen guten Use Case abbildet
+- Das Team hat ein gutes, kreatives Konzept, bzw. einen guten und kreativen Lösungsansatz, der einen sinnvollen Use Case abbildet
 - Das Konzept wird mit Hilfe einer HTML Seite (Konzeptseite) verständlich, interessant und abwechslungsreich dargestellt. Die Seite ist über die GitHub.io Seite des Repos abrufbar.
 - Zu dem Konzept gibt es einen Prototypen, der auf der Basis des [Challenge Repos](https://github.com/th-koeln/wba-challenge-2017) erzeugt wurde. 
 - Das Konzept und/oder der Prototyp gehen progressiv mit dem Stoff der Veranstaltung um und verwenden weiterführende Konzepte oder Technologien, z.B. Nutzung einer externen API, Implementierung einer interessanten Interaktion, smarte Übergänge mit Hilfe von CSS Transitions, Nutzung eines CSS Preprozessors, schlauer Einsatz eines Javascript Frameworks, etc.
