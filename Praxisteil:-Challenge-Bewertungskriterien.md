@@ -7,7 +7,7 @@
 - Der Prototyp ist über den ADV Server verfügbar gemacht worden, mit einem Htaccess Passwortschutz versehen und auf der Konzeptseite verlinkt.
 - Der Prototyp bettet sich gestalterisch und funktional gut in den gestalterischen Rahmen ein.
 - HTML, CSS und Javascript werden sinnvoll eingesetzt.
-- Der Quellcode und die Dateistruktur des Prototypen und der Konzeptseite sind gut strukturiert. 
+- Der Quellcode und die Dateien des Prototypen und der Konzeptseite sind gut strukturiert. 
 - Der Teilnehmer hat insgesamt mindestens 10 Commits auf dem Projekt gemacht, davon 3 Commits am Tag der finalen Challenge.
 - Der Teilnehmer hat am Tag der finalen Challenge mindestens 50 Zeilen produktiven Code beigetragen.
 
@@ -20,7 +20,7 @@
 - Der Prototyp ist über den ADV Server verfügbar gemacht worden, mit einem Htaccess Passwortschutz versehen und auf der Konzeptseite verlinkt.
 - Der Prototyp bettet sich gestalterisch und funktional gut in den gestalterischen Rahmen ein.
 - HTML, CSS und Javascript werden sinnvoll eingesetzt.
-- Der Quellcode und die Dateistruktur des Prototypen und der Konzeptseite sind gut strukturiert. 
+- Der Quellcode und die Dateien des Prototypen und der Konzeptseite sind gut strukturiert. 
 - Der Teilnehmer hat insgesamt mindestens 10 Commits auf dem Projekt gemacht, davon 3 Commits am Tag der finalen Challenge.
 - Der Teilnehmer hat am Tag der finalen Challenge mindestens 50 Zeilen produktiven Code beigetragen.
 
